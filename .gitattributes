@@ -1,0 +1,8 @@
+*.md linguist-detectable=true
+*.json linguist-detectable=true
+*.txt linguist-detectable=true
+*.csv linguist-detectable=true
+*.xml linguist-detectable=true
+*.yaml linguist-detectable=true
+*.yml linguist-detectable=true
+*.svg linguist-detectable=true

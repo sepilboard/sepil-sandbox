@@ -1,0 +1,10 @@
+{
+    "files.exclude": {
+        "**/.gitignore": true,
+        "**/.gitattributes": true
+    },
+
+    "terminal.integrated.env.windows": {
+        "PATH": "${workspaceFolder}\\tools\\bin;${env:PATH}"
+    }
+}
